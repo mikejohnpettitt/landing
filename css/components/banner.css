@@ -1,0 +1,19 @@
+.banner {
+    background-image: url("/landing/images/background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 400px;
+    color: white;
+    display: flex;
+}
+
+.banner p {
+    color: rgb(189, 189, 189);
+    margin: 0 0 48px 0;
+}
+
+.banner h1 {
+    font-size: 1.6em;
+}

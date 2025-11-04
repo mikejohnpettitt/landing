@@ -1,0 +1,27 @@
+.card {
+    width: 200px;
+    height: 280px;
+    box-shadow: 0 0px 6px rgba(0, 0, 0, 0.2);
+    padding: 24px;
+    font-size: 0.8em;
+    gap: 48px;
+    border-radius: 2px;
+    /* border: 1px solid rgba(0, 0, 0, 0.4); */
+    margin: 36px 0;
+    text-align: center;
+}
+
+.card img {
+    width: 80%;
+}
+
+.card-container {
+    width: 900px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.card p {
+    color: rgb(142, 142, 142);
+}
